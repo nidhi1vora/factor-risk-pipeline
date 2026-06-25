@@ -1,0 +1,14 @@
+yfinance
+pandas
+numpy
+statsmodels
+dask[distributed]
+fastapi
+uvicorn
+apscheduler
+reportlab
+requests
+lxml
+pytest
+httpx
+pyarrow
